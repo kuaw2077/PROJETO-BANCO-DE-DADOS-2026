@@ -1,0 +1,512 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "originX": 0,
+    "originY": 0,
+    "zoomLevel": 1,
+    "show": 431,
+    "database": 16,
+    "databaseName": "",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "lockSettings": 63
+  },
+  "doc": {
+    "tableIds": [
+      "03h7ge8hehllsvbku4ydf9ns0",
+      "03h7ghq655moyflmx0tujl7hi",
+      "03h7gjlwx5fc8ic4c3vr8dqrt",
+      "03h8r08d1yvm0b29fmy3jo6xu",
+      "03h94tpj2lxdlg63a5mzdr54g",
+      "03h94u6qymvkzdh537hc2ln11",
+      "03h94u8i4l5za38psv8roua0s"
+    ],
+    "relationshipIds": [
+      "03h94uekniuke1wp7hz0fyi4f",
+      "03h94uiynwhrs7epkpt4s9js2",
+      "03h94umhvjxn80vzuy3cp0yc1",
+      "03h94upn2w8t8a2jbfu8vj8dh",
+      "03h94urpifazvqpfk9ygvhsa2",
+      "03h94uuk9i8kw0g9ptg1nmnnx",
+      "03h94uvc9oajpagaectqnj1ej",
+      "03h94vl96gbrhjwkpb5339c8h"
+    ]
+  },
+  "collections": {
+    "tableEntities": {
+      "03h7ge8hehllsvbku4ydf9ns0": {
+        "id": "03h7ge8hehllsvbku4ydf9ns0",
+        "name": "jogos",
+        "columnIds": [
+          "03h94umcc9dyae5ag701yv34x",
+          "03h94w73tw9ridd8pr0uyvrrh",
+          "03h94w8493svadxg1j9h966fz",
+          "03h94wbf1k8iktjsba2oa62w5",
+          "03h94wdwj2oodxf3xw7qn8bwj",
+          "03h94wgcwbspnp5mr62zthxbn"
+        ],
+        "ui": {
+          "x": 541,
+          "y": 68
+        }
+      },
+      "03h7ghq655moyflmx0tujl7hi": {
+        "id": "03h7ghq655moyflmx0tujl7hi",
+        "name": "biblioteca",
+        "columnIds": [
+          "03h94umhvjxn80vzuy0ys523i",
+          "03h94upn2w8t8a2jbftg6h92p",
+          "03h94w3osmhrz9bei4i0urq5n"
+        ],
+        "ui": {
+          "x": 1041,
+          "y": 45
+        }
+      },
+      "03h7gjlwx5fc8ic4c3vr8dqrt": {
+        "id": "03h7gjlwx5fc8ic4c3vr8dqrt",
+        "name": "jogos_promocao",
+        "columnIds": [
+          "03h94vdruxpbltkkij03butky",
+          "03h94vl96gbrhjwkpb3ozab86",
+          "03h94vry2gm94hjecyapyffnp",
+          "03h94vw459ikypg6icaxln2id"
+        ],
+        "ui": {
+          "x": 524,
+          "y": 383
+        }
+      },
+      "03h8r08d1yvm0b29fmy3jo6xu": {
+        "id": "03h8r08d1yvm0b29fmy3jo6xu",
+        "name": "categoria",
+        "columnIds": [
+          "03h94uv9aqhkduigdugfdjsmu",
+          "03h94y7q8lv0m00gsbb4tz4wi"
+        ],
+        "ui": {
+          "x": 1039,
+          "y": -101
+        }
+      },
+      "03h94tpj2lxdlg63a5mzdr54g": {
+        "id": "03h94tpj2lxdlg63a5mzdr54g",
+        "name": "categoria_jogos",
+        "columnIds": [
+          "03h94uuk9i8kw0g9ptdorj3jv",
+          "03h94uvc9oajpagaect7t0oog"
+        ],
+        "ui": {
+          "x": 543,
+          "y": -101
+        }
+      },
+      "03h94u6qymvkzdh537hc2ln11": {
+        "id": "03h94u6qymvkzdh537hc2ln11",
+        "name": "transacao",
+        "columnIds": [
+          "03h94uda2e03f1ns4c7vmtm3l",
+          "03h94uekndfpfofwcw2gvib0q",
+          "03h94uiynwhrs7epkpr9ncozq",
+          "03h94urpifazvqpfk9wonpxqw",
+          "03h94xjhnuu1lcxe27slzrq0l",
+          "03h94xmed9ohharfchznt8px0",
+          "03h94xrk86uebdbuorpdslxn1"
+        ],
+        "ui": {
+          "x": 1024,
+          "y": 234
+        }
+      },
+      "03h94u8i4l5za38psv8roua0s": {
+        "id": "03h94u8i4l5za38psv8roua0s",
+        "name": "jogador",
+        "columnIds": [
+          "03h94uebfxel91i89c6jqlf2e",
+          "03h94xwj8f9fiybbxc5wj9t86",
+          "03h94xyha4h5gzg3rosp5a0cw",
+          "03h94xzr309m6n0ulndr2x6ms",
+          "03h94y24x9via9ak6jpceent0",
+          "03h94y4huqcbealuiqxiqedg3"
+        ],
+        "ui": {
+          "x": 1611,
+          "y": 185
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "03h94umcc9dyae5ag701yv34x": {
+        "id": "03h94umcc9dyae5ag701yv34x",
+        "tableId": "03h7ge8hehllsvbku4ydf9ns0",
+        "dataType": "serial",
+        "options": 10
+      },
+      "03h94w73tw9ridd8pr0uyvrrh": {
+        "id": "03h94w73tw9ridd8pr0uyvrrh",
+        "tableId": "03h7ge8hehllsvbku4ydf9ns0",
+        "name": "nome",
+        "dataType": "text",
+        "options": 8
+      },
+      "03h94w8493svadxg1j9h966fz": {
+        "id": "03h94w8493svadxg1j9h966fz",
+        "tableId": "03h7ge8hehllsvbku4ydf9ns0",
+        "name": "valor_reais",
+        "dataType": "decimal",
+        "options": 8
+      },
+      "03h94wbf1k8iktjsba2oa62w5": {
+        "id": "03h94wbf1k8iktjsba2oa62w5",
+        "tableId": "03h7ge8hehllsvbku4ydf9ns0",
+        "name": "data_lancamento",
+        "dataType": "date",
+        "options": 8
+      },
+      "03h94wdwj2oodxf3xw7qn8bwj": {
+        "id": "03h94wdwj2oodxf3xw7qn8bwj",
+        "tableId": "03h7ge8hehllsvbku4ydf9ns0",
+        "name": "descricao",
+        "dataType": "text",
+        "options": 8
+      },
+      "03h94wgcwbspnp5mr62zthxbn": {
+        "id": "03h94wgcwbspnp5mr62zthxbn",
+        "tableId": "03h7ge8hehllsvbku4ydf9ns0",
+        "name": "classificacao_ind",
+        "dataType": "text",
+        "options": 8
+      },
+      "03h94umhvjxn80vzuy0ys523i": {
+        "id": "03h94umhvjxn80vzuy0ys523i",
+        "tableId": "03h7ghq655moyflmx0tujl7hi",
+        "name": "jogos_id_fk",
+        "dataType": "serial",
+        "options": 8
+      },
+      "03h94upn2w8t8a2jbftg6h92p": {
+        "id": "03h94upn2w8t8a2jbftg6h92p",
+        "tableId": "03h7ghq655moyflmx0tujl7hi",
+        "name": "jogados_id_fk",
+        "dataType": "serial",
+        "options": 8
+      },
+      "03h94w3osmhrz9bei4i0urq5n": {
+        "id": "03h94w3osmhrz9bei4i0urq5n",
+        "tableId": "03h7ghq655moyflmx0tujl7hi",
+        "name": "data_compra",
+        "dataType": "date",
+        "options": 0
+      },
+      "03h94vdruxpbltkkij03butky": {
+        "id": "03h94vdruxpbltkkij03butky",
+        "tableId": "03h7gjlwx5fc8ic4c3vr8dqrt",
+        "name": "id",
+        "dataType": "serial",
+        "options": 10
+      },
+      "03h94vl96gbrhjwkpb3ozab86": {
+        "id": "03h94vl96gbrhjwkpb3ozab86",
+        "tableId": "03h7gjlwx5fc8ic4c3vr8dqrt",
+        "name": "jogos_id_fk",
+        "dataType": "serial",
+        "options": 8
+      },
+      "03h94vry2gm94hjecyapyffnp": {
+        "id": "03h94vry2gm94hjecyapyffnp",
+        "tableId": "03h7gjlwx5fc8ic4c3vr8dqrt",
+        "name": "desconto_porcentagem",
+        "dataType": "int4",
+        "options": 8
+      },
+      "03h94vw459ikypg6icaxln2id": {
+        "id": "03h94vw459ikypg6icaxln2id",
+        "tableId": "03h7gjlwx5fc8ic4c3vr8dqrt",
+        "name": "inicio_promocao",
+        "dataType": "timestamp",
+        "options": 8
+      },
+      "03h94uv9aqhkduigdugfdjsmu": {
+        "id": "03h94uv9aqhkduigdugfdjsmu",
+        "tableId": "03h8r08d1yvm0b29fmy3jo6xu",
+        "name": "id",
+        "dataType": "serial",
+        "options": 10
+      },
+      "03h94y7q8lv0m00gsbb4tz4wi": {
+        "id": "03h94y7q8lv0m00gsbb4tz4wi",
+        "tableId": "03h8r08d1yvm0b29fmy3jo6xu",
+        "name": "nome",
+        "dataType": "text",
+        "options": 8
+      },
+      "03h94uuk9i8kw0g9ptdorj3jv": {
+        "id": "03h94uuk9i8kw0g9ptdorj3jv",
+        "tableId": "03h94tpj2lxdlg63a5mzdr54g",
+        "name": "jogos_id_fk",
+        "dataType": "serial",
+        "options": 8
+      },
+      "03h94uvc9oajpagaect7t0oog": {
+        "id": "03h94uvc9oajpagaect7t0oog",
+        "tableId": "03h94tpj2lxdlg63a5mzdr54g",
+        "name": "categotias_id_fk",
+        "dataType": "serial",
+        "options": 8
+      },
+      "03h94uda2e03f1ns4c7vmtm3l": {
+        "id": "03h94uda2e03f1ns4c7vmtm3l",
+        "tableId": "03h94u6qymvkzdh537hc2ln11",
+        "name": "id",
+        "dataType": "serial",
+        "options": 10
+      },
+      "03h94uekndfpfofwcw2gvib0q": {
+        "id": "03h94uekndfpfofwcw2gvib0q",
+        "tableId": "03h94u6qymvkzdh537hc2ln11",
+        "name": "comprador_id",
+        "dataType": "serial",
+        "options": 8
+      },
+      "03h94uiynwhrs7epkpr9ncozq": {
+        "id": "03h94uiynwhrs7epkpr9ncozq",
+        "tableId": "03h94u6qymvkzdh537hc2ln11",
+        "name": "recebedor_id",
+        "dataType": "serial",
+        "options": 8
+      },
+      "03h94urpifazvqpfk9wonpxqw": {
+        "id": "03h94urpifazvqpfk9wonpxqw",
+        "tableId": "03h94u6qymvkzdh537hc2ln11",
+        "name": "jogos_id-fk",
+        "dataType": "serial",
+        "options": 8
+      },
+      "03h94xjhnuu1lcxe27slzrq0l": {
+        "id": "03h94xjhnuu1lcxe27slzrq0l",
+        "tableId": "03h94u6qymvkzdh537hc2ln11",
+        "name": "valor_pago_reais",
+        "dataType": "decimal",
+        "options": 8
+      },
+      "03h94xmed9ohharfchznt8px0": {
+        "id": "03h94xmed9ohharfchznt8px0",
+        "tableId": "03h94u6qymvkzdh537hc2ln11",
+        "name": "tipo_transacao",
+        "comment": "débito/crédito/pix",
+        "dataType": "text",
+        "options": 8
+      },
+      "03h94xrk86uebdbuorpdslxn1": {
+        "id": "03h94xrk86uebdbuorpdslxn1",
+        "tableId": "03h94u6qymvkzdh537hc2ln11",
+        "name": "data_compra",
+        "dataType": "timestamp",
+        "options": 8
+      },
+      "03h94uebfxel91i89c6jqlf2e": {
+        "id": "03h94uebfxel91i89c6jqlf2e",
+        "tableId": "03h94u8i4l5za38psv8roua0s",
+        "name": "id",
+        "dataType": "serial",
+        "options": 10
+      },
+      "03h94xwj8f9fiybbxc5wj9t86": {
+        "id": "03h94xwj8f9fiybbxc5wj9t86",
+        "tableId": "03h94u8i4l5za38psv8roua0s",
+        "name": "nome_jogador",
+        "dataType": "text",
+        "options": 8
+      },
+      "03h94xyha4h5gzg3rosp5a0cw": {
+        "id": "03h94xyha4h5gzg3rosp5a0cw",
+        "tableId": "03h94u8i4l5za38psv8roua0s",
+        "name": "email",
+        "dataType": "text",
+        "options": 8
+      },
+      "03h94xzr309m6n0ulndr2x6ms": {
+        "id": "03h94xzr309m6n0ulndr2x6ms",
+        "tableId": "03h94u8i4l5za38psv8roua0s",
+        "name": "nick_name",
+        "dataType": "text",
+        "options": 8
+      },
+      "03h94y24x9via9ak6jpceent0": {
+        "id": "03h94y24x9via9ak6jpceent0",
+        "tableId": "03h94u8i4l5za38psv8roua0s",
+        "name": "data_cadastro",
+        "dataType": "date",
+        "options": 8
+      },
+      "03h94y4huqcbealuiqxiqedg3": {
+        "id": "03h94y4huqcbealuiqxiqedg3",
+        "tableId": "03h94u8i4l5za38psv8roua0s",
+        "name": "data_nasc",
+        "dataType": "date",
+        "options": 8
+      }
+    },
+    "relationshipEntities": {
+      "03h94uekniuke1wp7hz0fyi4f": {
+        "id": "03h94uekniuke1wp7hz0fyi4f",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h94u8i4l5za38psv8roua0s",
+          "columnIds": [
+            "03h94uebfxel91i89c6jqlf2e"
+          ]
+        },
+        "end": {
+          "tableId": "03h94u6qymvkzdh537hc2ln11",
+          "columnIds": [
+            "03h94uekndfpfofwcw2gvib0q"
+          ]
+        }
+      },
+      "03h94uiynwhrs7epkpt4s9js2": {
+        "id": "03h94uiynwhrs7epkpt4s9js2",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h94u8i4l5za38psv8roua0s",
+          "columnIds": [
+            "03h94uebfxel91i89c6jqlf2e"
+          ]
+        },
+        "end": {
+          "tableId": "03h94u6qymvkzdh537hc2ln11",
+          "columnIds": [
+            "03h94uiynwhrs7epkpr9ncozq"
+          ]
+        }
+      },
+      "03h94umhvjxn80vzuy3cp0yc1": {
+        "id": "03h94umhvjxn80vzuy3cp0yc1",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h7ge8hehllsvbku4ydf9ns0",
+          "columnIds": [
+            "03h94umcc9dyae5ag701yv34x"
+          ]
+        },
+        "end": {
+          "tableId": "03h7ghq655moyflmx0tujl7hi",
+          "columnIds": [
+            "03h94umhvjxn80vzuy0ys523i"
+          ]
+        }
+      },
+      "03h94upn2w8t8a2jbfu8vj8dh": {
+        "id": "03h94upn2w8t8a2jbfu8vj8dh",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h94u8i4l5za38psv8roua0s",
+          "columnIds": [
+            "03h94uebfxel91i89c6jqlf2e"
+          ]
+        },
+        "end": {
+          "tableId": "03h7ghq655moyflmx0tujl7hi",
+          "columnIds": [
+            "03h94upn2w8t8a2jbftg6h92p"
+          ]
+        }
+      },
+      "03h94urpifazvqpfk9ygvhsa2": {
+        "id": "03h94urpifazvqpfk9ygvhsa2",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h7ge8hehllsvbku4ydf9ns0",
+          "columnIds": [
+            "03h94umcc9dyae5ag701yv34x"
+          ]
+        },
+        "end": {
+          "tableId": "03h94u6qymvkzdh537hc2ln11",
+          "columnIds": [
+            "03h94urpifazvqpfk9wonpxqw"
+          ]
+        }
+      },
+      "03h94uuk9i8kw0g9ptg1nmnnx": {
+        "id": "03h94uuk9i8kw0g9ptg1nmnnx",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h7ge8hehllsvbku4ydf9ns0",
+          "columnIds": [
+            "03h94umcc9dyae5ag701yv34x"
+          ]
+        },
+        "end": {
+          "tableId": "03h94tpj2lxdlg63a5mzdr54g",
+          "columnIds": [
+            "03h94uuk9i8kw0g9ptdorj3jv"
+          ]
+        }
+      },
+      "03h94uvc9oajpagaectqnj1ej": {
+        "id": "03h94uvc9oajpagaectqnj1ej",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h8r08d1yvm0b29fmy3jo6xu",
+          "columnIds": [
+            "03h94uv9aqhkduigdugfdjsmu"
+          ]
+        },
+        "end": {
+          "tableId": "03h94tpj2lxdlg63a5mzdr54g",
+          "columnIds": [
+            "03h94uvc9oajpagaect7t0oog"
+          ]
+        }
+      },
+      "03h94vl96gbrhjwkpb5339c8h": {
+        "id": "03h94vl96gbrhjwkpb5339c8h",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h7ge8hehllsvbku4ydf9ns0",
+          "columnIds": [
+            "03h94umcc9dyae5ag701yv34x"
+          ]
+        },
+        "end": {
+          "tableId": "03h7gjlwx5fc8ic4c3vr8dqrt",
+          "columnIds": [
+            "03h94vl96gbrhjwkpb3ozab86"
+          ]
+        }
+      }
+    }
+  }
+}
