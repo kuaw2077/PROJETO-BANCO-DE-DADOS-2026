@@ -1,30 +1,4 @@
--- FUNCTION - CALCULA PREÇO FINAL COM DESCONTO
-CREATE OR REPLACE FUNCTION fn_preco_final_jogo(p_jogo_id INT)
-RETURNS DECIMAL(6,2) AS $$
-DECLARE
-  valor_original DECIMAL(6,2);
-  desconto INT;
-  preco_final DECIMAL(6,2);
-BEGIN
-SELECT valor_reais INTO valor_original
-FROM jogos
-WHERE id = p_jogo_id;
-
-SELECT desconto_porcentagem INTO desconto
-FROM jogos_promocao
-WHERE jogos_id_fk = p_jogo_id;
-
-IF desconto IS NOT NULL THEN
-  preco_final := ROUND(valor_original - (valor_original * desconto / 100.0), 2);
-ELSE
-  preco_final := valor_original;
-END IF;
-
-RETURN preco_final;
-END;
-$$ LANGUAGE plpgsql;
-
--- PROCEDURE - REGISTRA VENDA APLICANDO DESCONTO
+--  PROCEDURE - REGISTRA VENDA APLICANDO DESCONTO
 CREATE OR REPLACE PROCEDURE realizar_compra(
   p_comprador_id INT,
   p_recebedor_id INT,
