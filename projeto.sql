@@ -399,7 +399,6 @@ SELECT
 FROM jogador;
 
 
-
 -- PROCEDURE - REGISTRA VENDA APLICANDO DESCONTO
 CREATE OR REPLACE PROCEDURE realizar_compra(
   p_comprador_id INT,
@@ -493,15 +492,6 @@ JOIN jogador comp     ON t.comprador_id = comp.id
 JOIN jogador rec      ON t.recebedor_id = rec.id
 -- WHERE comp.nome_jogador ILIKE '%Pedro%' OR rec.nome_jogador ILIKE '%Pedro%'
 ORDER BY t.data_compra;
-
-
-
-
-
-
-
-
--- fetch 
 
 -- SELECT * FROM categorias_jogos;
 -- SELECT * FROM jogos;
