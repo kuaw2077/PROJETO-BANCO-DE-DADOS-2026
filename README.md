@@ -1,4 +1,3 @@
-[readme_do_projeto (2).md](https://github.com/user-attachments/files/35646913/readme_do_projeto.2.md)
 # Plataforma de Distribuicao de Jogos Digitais — Banco de Dados (PostgreSQL)
 
 Projeto de modelagem e implementacao de um banco de dados relacional em **PostgreSQL** para uma loja e biblioteca de jogos digitais (inspirada na Steam), contemplando controle de catalogo, promocoes dinamicas, vendas proprias, envio de presentes entre usuarios, validacao automatica de classificacao indicativa, exclusao logica de contas (*Soft Delete*) e views analiticas.
