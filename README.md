@@ -115,7 +115,6 @@ Além das operações fundamentais de **DDL**, **DML** (`INSERT`, `UPDATE`, `DEL
 ├── insert.sql                 # 4. Carga inicial de dados (DML)
 ├── views.sql                  # 5. Criação das Views (consultas virtuais)
 ├── select_join_order_by.sql   # 6. Consultas, junções e relatórios (DQL)
-├── indices.md                 # Documentação e scripts de indexação
 └── README.md                  # Documentação principal do projeto
 ```
 
