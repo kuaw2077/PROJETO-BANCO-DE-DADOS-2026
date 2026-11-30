@@ -108,14 +108,14 @@ Além das operações fundamentais de **DDL**, **DML** (`INSERT`, `UPDATE`, `DEL
 ## Organização do Repositório
 
 ```text
-├── tabelas.sql                # 1. Criação das tabelas, PKs e FKs (DDL)
+├── README.md                  # Documentação principal do projeto
 ├── tabelas.erd                # Diagrama Entidade-Relacionamento (ERD Editor)
+├── tabelas.sql                # 1. Criação das tabelas, PKs e FKs (DDL)
 ├── trigger.sql                # 2. Triggers e funções de automação
 ├── funcoes.sql                # 3. Functions e Procedures armazenadas
 ├── insert.sql                 # 4. Carga inicial de dados (DML)
 ├── views.sql                  # 5. Criação das Views (consultas virtuais)
-├── select_join_order_by.sql   # 6. Consultas, junções e relatórios (DQL)
-└── README.md                  # Documentação principal do projeto
+└──  select_join_order_by.sql   # 6. Consultas, junções e relatórios (DQL)
 ```
 
 ## Tecnologias Utilizadas
