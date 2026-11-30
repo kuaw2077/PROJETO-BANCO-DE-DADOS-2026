@@ -171,22 +171,6 @@ VALUES
 ('Katniss Everdeen',  'Tordo_D12',        'katniss@panem.org',  '2022-05-04',     '1998-05-08'),
 ('Light Yagami',    'Kira_DN',          'light@email.com',    '2021-02-28',     '2001-02-28');
 
--- BIBLIOTECA 
-INSERT INTO biblioteca (jogador_id_fk)
-VALUES
-(1),
-(2),
-(3),
-(4),
-(5),
-(6),
-(7),
-(8),
-(9), 
-(10),
-(11),
-(12),
-(13); 
 
 -- DADOS DA TRANSAÇÃO
 INSERT INTO transacao (comprador_id, recebedor_id, jogos_id_fk, valor_pago_reais, tipo_transacao, data_compra)
