@@ -26,14 +26,6 @@ j.data_cadastro AS "Data de cadastro",
 j.data_nasc     AS "Data de nascimento"
 FROM jogador j;
 
--- JOGOS EM PROMOÇÃO
-SELECT
-j.nome                  AS "Jogos",
-p.desconto_porcentagem  AS "Desconto (%)",
-p.inicio_promocao       AS "Inicio da promoção"
-FROM jogos_promocao p
-JOIN jogos j            ON p.jogos_id_fk = j.id;
-
 -- TRANSAÇÕES DOS JOGADORES
 SELECT
   comp.nome_jogador   AS "Quem comprou",
