@@ -1,7 +1,23 @@
-[readme_do_projeto (1).md](https://github.com/user-attachments/files/35646881/readme_do_projeto.1.md)
+[readme_do_projeto (2).md](https://github.com/user-attachments/files/35646913/readme_do_projeto.2.md)
 # Plataforma de Distribuicao de Jogos Digitais — Banco de Dados (PostgreSQL)
 
 Projeto de modelagem e implementacao de um banco de dados relacional em **PostgreSQL** para uma loja e biblioteca de jogos digitais (inspirada na Steam), contemplando controle de catalogo, promocoes dinamicas, vendas proprias, envio de presentes entre usuarios, validacao automatica de classificacao indicativa, exclusao logica de contas (*Soft Delete*) e views analiticas.
+
+---
+
+## Organizacao do Repositorio
+
+```text
+.
+├── README.md                  # Documentacao geral do projeto
+├── tabelas.erd                # Diagrama Entidade-Relacionamento (ERD)
+├── tabelas.sql                # 1. DDL: Criacao das 7 tabelas e chaves
+├── trigger.sql                # 2. PL/pgSQL: Triggers de idade e biblioteca
+├── funcoes.sql                # 3. PL/pgSQL: Functions e Procedures (venda e Soft Delete)
+├── insert.sql                 # 4. DML: Carga inicial de dados
+├── views.sql                  # 5. DQL: Criacao das 7 Views analiticas
+└── select_join_order_by.sql   # 6. DQL: Consultas especificas, JOINs e relatorios
+```
 
 ---
 
@@ -89,7 +105,7 @@ erDiagram
 
 Toda a logica critica de negocio e validada diretamente na camada do SGBD por meio de **Triggers**, **Functions** e **Stored Procedures**:
 
-### Triggers
+### Triggers (`trigger.sql`)
 
 1. **`trg_validar_classificacao_indicativa` (`BEFORE INSERT ON transacao`)**
    * Invoca `fn_validar_idade_compra()`.
@@ -98,19 +114,19 @@ Toda a logica critica de negocio e validada diretamente na camada do SGBD por me
    * Invoca `fn_enviar_para_biblioteca()`.
    * Insere automaticamente o jogo adquirido na tabela `biblioteca` do `recebedor_id` logo apos a aprovacao da compra.
 
-### Functions
+### Functions (`funcoes.sql`)
 
 * **`fn_preco_final_jogo(p_jogo_id INT)`**: Verifica se o jogo possui desconto ativo em `jogos_promocao` e retorna o preco final calculado com duas casas decimais (ou o preco original caso nao esteja em oferta).
 * **`fn_total_jogos_jogador(p_jogador_id INT)`**: Retorna a quantidade total de jogos presentes na biblioteca de um jogador especifico.
 
-### Stored Procedures
+### Stored Procedures (`funcoes.sql`)
 
 * **`realizar_compra(p_comprador_id, p_recebedor_id, p_jogo_id, p_tipo_transacao)`**: Orquestra todo o fluxo de venda, calculando o preco promocional via `fn_preco_final_jogo`, gravando o recibo em `transacao` e acionando em cadeia as validacoes de idade e a entrega na biblioteca.
 * **`desativar_conta_jogador(p_jogador_id)`**: Implementa o padrao de **Soft Delete (Exclusao Logica)**. Atualiza `ativo = FALSE` na tabela `jogador` e remove os titulos da `biblioteca` atual, preservando integralmente o historico financeiro na tabela `transacao`.
 
 ---
 
-## Views Analiticas
+## Views Analiticas (`views.sql`)
 
 Para simplificar o consumo dos dados pela camada de aplicacao e encapsular `JOINs` e expressoes condicionais (`CASE WHEN`), o projeto disponibiliza **7 Views**:
 
@@ -124,20 +140,21 @@ Para simplificar o consumo dos dados pela camada de aplicacao e encapsular `JOIN
 
 ---
 
-## Como Executar o Projeto
+## Como Executar
 
-1. **Crie o banco de dados no PostgreSQL:**
+Para que as regras automaticas (validacao de idade e preenchimento da biblioteca) funcionem durante a carga inicial, siga rigorosamente esta ordem:
+
+1. Crie um banco de dados vazio no **PostgreSQL**:
    ```sql
    CREATE DATABASE steam;
    \c steam
    ```
-
-2. **Execute o script SQL completo na ordem estruturada:**
-   * Criacao das tabelas (`CREATE TABLE`).
-   * Criacao das *Triggers* (`fn_enviar_para_biblioteca`, `fn_validar_idade_compra`).
-   * Carga inicial de dados (`INSERT INTO` para categorias, jogos, categorias_jogos, jogador, transacao e jogos_promocao).
-   * Criacao das *Functions* e *Stored Procedures* (`fn_preco_final_jogo`, `fn_total_jogos_jogador`, `realizar_compra`, `desativar_conta_jogador`).
-   * Criacao e consulta das *Views* (`view_categorias`, `view_catalogo_jogos`, `view_categorias_jogos`, `view_jogadores`, `view_biblioteca_jogadores`, `view_transacoes_jogadores`, `view_vitrine_promocoes`).
+2. Execute `tabelas.sql` para criar a estrutura fisica das tabelas.
+3. Execute `trigger.sql` para ativar os gatilhos de validacao etaria e entrega automatica na biblioteca antes das insercoes.
+4. Execute `funcoes.sql` para registrar as *Functions* e as *Procedures* de venda e exclusao logica.
+5. Execute `insert.sql` para popular o banco; as transacoes registradas acionarao automaticamente as *Triggers* e preencherao a tabela `biblioteca`.
+6. Execute `views.sql` para criar as 7 visoes virtuais do banco.
+7. Execute `select_join_order_by.sql` para realizar as consultas especificas e gerar os relatorios.
 
 ### Exemplos de Testes Rapidos
 
