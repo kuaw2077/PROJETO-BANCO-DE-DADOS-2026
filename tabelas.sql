@@ -23,12 +23,14 @@ CREATE TABLE jogador (
   nick_name       TEXT NOT NULL,
   email           TEXT NOT NULL,
   data_cadastro   date NOT NULL,
-  data_nasc       date NOT NULL
+  data_nasc       date NOT NULL,
+  ativo           BOOLEAN NOT NULL DEFAULT TRUE
 );
 
 CREATE TABLE biblioteca (
   jogos_id_fk     SERIAL REFERENCES jogos(id),
-  jogador_id_fk   SERIAL REFERENCES jogador(id)
+  jogador_id_fk   SERIAL REFERENCES jogador(id),
+  data_compra     DATE
 );
 
 CREATE TABLE jogos_promocao (
